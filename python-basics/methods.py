@@ -22,6 +22,6 @@ T=dna_seq.count('T')
 GC_content=(G+C)/len(dna_seq)*100
 print(GC_content)
 ---------------------------
-my-protein='MKSLFSP'
+my_protein='MKSLFSP'
 Ser_count=my_protein.count('S')/len(my_protein)*100
 print(Ser_count)
