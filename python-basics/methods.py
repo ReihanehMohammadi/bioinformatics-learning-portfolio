@@ -23,5 +23,9 @@ GC_content=(G+C)/len(dna_seq)*100
 print(GC_content)
 ---------------------------
 my_protein='MKSLFSP'
-Ser_count=my_protein.count('S')/len(my_protein)*100
-print(Ser_count)
+Ser_cont=my_protein.count('S')/len(my_protein)*100
+print(Ser_cont)
+#Rounding to 3 decimal places(رند کردن تا 3 رقم اعشار(
+print(rond(Ser_cont,3))
+print("Serin content", rond(Ser_cont,3))
+print("Serin content =", str(rond(Ser_cont,3)))
