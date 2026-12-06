@@ -54,3 +54,5 @@ print(dna_seq[3:])
 print(dna_seq[:])
 #extract all the characters till -4th character
 print(dna_seq[:-4])
+------------------------------------------------
+# omit the space
