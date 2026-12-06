@@ -25,7 +25,7 @@ print(GC_content)
 my_protein='MKSLFSP'
 Ser_cont=my_protein.count('S')/len(my_protein)*100
 print(Ser_cont)
-#Rounding to 3 decimal places(رند کردن تا 3 رقم اعشار(
+#Rounding to 3 decimal places(رند کردن تا 3 رقم اعشار)
 print(rond(Ser_cont,3))
 print("Serin content", rond(Ser_cont,3))
 print("Serin content =", str(rond(Ser_cont,3)))
@@ -43,8 +43,14 @@ print(m_rna.find("AUG")) # = print(m_rna.index("AUG"))
 dna_seq = "TACCGATATAG"
 #from this sequence find and extract 5th charactor
 fifth_nucleotide = dna_seq[4]
-print(fifth_nucleotide)
-=
-print(fifth_nucleotide = dna_seq[4])
+print(fifth_nucleotide) #or fifth_nucleotide = dna_seq[4]
 #extract "CGA"
 print(dna_seq[3:6])
+#extract second last nucleotide
+print(dna_seq[-2]) # or sec_last_nucl=dna_seq[-2]
+#extract from characters 3 to the end
+print(dna_seq[3:])
+# extract all the characters
+print(dna_seq[:])
+#extract all the characters till -4th character
+print(dna_seq[:-4])
