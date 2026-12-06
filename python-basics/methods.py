@@ -38,3 +38,13 @@ print(m_rna.find("AUG")) # = print(m_rna.index("AUG"))
 #index=position
 #when u ask find somthing, it means show the position, 103 = index = position
 # if the answer is -1 it means there is no "...".
+# the difference between .index vs .find : is there were no "..."; find: -1 , index: not find
+-------------------------------------------------------------------------------------------------
+dna_seq = "TACCGATATAG"
+#from this sequence find and extract 5th charactor
+fifth_nucleotide = dna_seq[4]
+print(fifth_nucleotide)
+=
+print(fifth_nucleotide = dna_seq[4])
+#extract "CGA"
+print(dna_seq[3:6])
