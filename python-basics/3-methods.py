@@ -56,3 +56,12 @@ print(dna_seq[:])
 print(dna_seq[:-4])
 ------------------------------------------------
 # omit the space
+first_name = 'Reihaneh  '
+last_name = '    Mohammadi'
+print(first_name+last_name)
+print(first_name.rstrip()+last_name.lstrip())
+print(first_name+last_name.strip())
+------------------------------------------------
+massege = f"Hello,{first_name}{last_name}!"
+print(massege)
+-----------------------------------------------
