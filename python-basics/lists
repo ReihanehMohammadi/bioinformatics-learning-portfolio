@@ -2,6 +2,23 @@ a,b,c= 8,5.3,'Hello'
 my_list = [1,2.6,'Pythonist', 3*2, [10,3,7],a,b,c]
 print(my_list)
 -------------------------------------------------------
+#converting string to list by each letter
 my_str="MKNSTWR"
 my_list = list(my_str)
 print(my_list)
+---------------------------------------------
+#converting string to list by each letter
+my_word='I am a Geneticist'
+my_list=list(my_word)
+print(my_list)
+------------------------------------------------
+#converting string to list by each word
+my_word='I am a Geneticist'
+my_list=list(my_word.split())
+print(my_list)
+-------------------------------------------
+#converting string to list by ','
+my_list='I,like,you'
+my_list=list(my_list.split(','))
+print(my_list)
+--------------------------------------
