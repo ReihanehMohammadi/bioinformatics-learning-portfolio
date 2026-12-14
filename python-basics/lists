@@ -49,3 +49,5 @@ my_list[0:0]='sara','is','coding','python'
 print(my_list)
 my_list[1:1]='hamid','gone'
 print(my_list)
+my_list[0:2]='sara','is','coding','python'
+print(my_list)
