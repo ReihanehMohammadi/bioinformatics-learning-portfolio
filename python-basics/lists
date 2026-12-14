@@ -21,4 +21,31 @@ print(my_list)
 my_list='I,like,you'
 my_list=list(my_list.split(','))
 print(my_list)
---------------------------------------
+------------------------------------------------------
+#Allocating each agent in the list to another agent:
+num_test = '137,69,0,32.8,50'
+Glucose,Bloodpressure,skinthickness,Insuline,BMI = num_test.split(',')
+print(Glucose)
+print(BMI)
+---------------------------------------------------------------------------------
+#To sum 2 lists
+my_list = [1,2,3]+['first','second','third']
+print(my_list)
+-----------------------------------------------
+#to Multiplying A lsit
+my_list = [1,2,3]*3
+print(my_list)
+-------------------------
+#Nested list
+friends = [['reihaneh',['paris','england','italy']], ['faeze','atena','roma'],['taranom',['england','germany','sweden',['londen']]]]
+print(friends[2][1][3])
+-------------------------------------------------------------------------------------------------------------------------------------------
+#lists are mutable
+my_list = [10,20,30,40,50,60]
+print(my_list)
+my_list[0]='sara'
+print(my_list)
+my_list[0:0]='sara','is','coding','python'
+print(my_list)
+my_list[1:1]='hamid','gone'
+print(my_list)
