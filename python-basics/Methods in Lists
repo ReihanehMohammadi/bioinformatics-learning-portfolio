@@ -23,6 +23,8 @@ my_list=[5,10,2,3,6,8,18]
 print(max(my_list),min(my_list),sum(my_list),len(my_list))
 my_list.sort()
 print(my_list)
+#or
+print(sorted(my_list))
 my_list.sort(reverse=True)
 print(my_list)
 -------------------------------------------------------------
