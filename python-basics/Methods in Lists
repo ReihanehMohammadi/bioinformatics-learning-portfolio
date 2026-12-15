@@ -1,0 +1,19 @@
+my_list=['ATG','GGC','CCC','ATG','TTA']
+print(my_list.count('ATG'))
+print(my_list.index('GGC'))
+print(my_list.append('AAA'))
+print(my_list.insert(1,'TTT'))
+print(my_list.remove('CCC'))
+#to remove the last index:
+my_list.pop()
+print(my_list)
+#remove=pop with index
+print(my_list.pop(3))
+print(len(my_list))
+---------------------------------------------
+my_list=[5,10,2,3,6,8,18]
+print(max(my_list),min(my_list),sum(my_list),len(my_list))
+my_list.sort()
+print(my_list)
+my_list.sort(reverse=True)
+print(my_list)
