@@ -12,3 +12,8 @@ print(my_list)
 my_list = [1,2,3,4]
 my_tuple = tuple(my_list)
 print(my_tuple)
+-----------------------------
+#membership test
+my_seq = 'MRVRSWEDTRSAVW'
+print('M' in my_seq)
+print('M' not in my_seq)
