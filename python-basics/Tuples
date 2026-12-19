@@ -1,0 +1,14 @@
+#Tuple is immutable. Sp u can not change anything.
+#to figure out type of data
+my_tuple=(0,15,'NAVID')
+print(my_tuple,type(my_tuple))
+------------------------------------------------------
+#tuple->list
+my_tuple = (1,2,3,4)
+my_list = list(my_tuple)
+print(my_list)
+---------------------------
+#list->tuple
+my_list = [1,2,3,4]
+my_tuple = tuple(my_list)
+print(my_tuple)
