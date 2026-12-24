@@ -1,2 +1,22 @@
 acid_amine = {'A':'Ala','M':'Met'}
-print(len(acids_amine))
+print(len(acid_amine))
+#adding to dictionary
+acid_amine['H']='His'
+print(acid_amine)
+#deleting a key in dictionary
+acid_amine.pop('M')
+print(acid_amine)
+#deleting all of the keys
+acid_amine.clear()
+print(acid_amine)
+#to have keys & values seprately
+print(acid_amine.keys())
+print(acid_amine.values())
+#making dic to a tuple
+print(acid_amine.items())
+#having the key, but do not know the values
+print(acid_amine['A'])
+#u r looking for a key which is not in ur dic, if there was not, put n value for it.
+acid_amine = {'A': 'Ala', 'M': 'Met', 'H': 'His'}
+dic_run= acid_amine.get('Z','Not avalaible')
+print(dic_run)
