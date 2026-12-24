@@ -32,3 +32,4 @@ print(dic_run)
 acid_amine_2=acid_amine.copy()
 print(acid_amine_2)
 -----------------------------------
+keys & values can ve anything such as tuples,string,lists,etc
