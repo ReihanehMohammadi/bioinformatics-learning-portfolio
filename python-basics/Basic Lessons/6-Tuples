@@ -1,4 +1,4 @@
-#Tuple is immutable. Sp u can not change anything.
+#Tuple is immutable. So u can not change anything.
 #to figure out type of data
 my_tuple=(0,15,'NAVID')
 print(my_tuple,type(my_tuple))
